@@ -1,6 +1,6 @@
 //
-//  TestApp.swift
-//  Test
+//  MemoryLeakDemoApp.swift
+//  MemoryLeakDemo
 //
 //  Created by Vasuki Uday Kiran Vudathala on 3/23/26.
 //
@@ -9,7 +9,7 @@ import SwiftUI
 import SwiftData
 
 @main
-struct TestApp: App {
+struct MemoryLeakDemoApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,

@@ -6,7 +6,7 @@
 //
 
 import Testing
-@testable import Test
+@testable import MemoryLeakDemo
 
 struct TestTests {
 

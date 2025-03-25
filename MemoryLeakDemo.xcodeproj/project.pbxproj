@@ -12,37 +12,37 @@
 			containerPortal = FB9D26C12F71E1CB004655BF /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = FB9D26C82F71E1CB004655BF;
-			remoteInfo = Test;
+			remoteInfo = MemoryLeakDemo;
 		};
 		FB9D26E32F71E1CD004655BF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = FB9D26C12F71E1CB004655BF /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = FB9D26C82F71E1CB004655BF;
-			remoteInfo = Test;
+			remoteInfo = MemoryLeakDemo;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		FB9D26C92F71E1CB004655BF /* Test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Test.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		FB9D26D82F71E1CD004655BF /* TestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		FB9D26E22F71E1CD004655BF /* TestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB9D26C92F71E1CB004655BF /* MemoryLeakDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MemoryLeakDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB9D26D82F71E1CD004655BF /* MemoryLeakDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MemoryLeakDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB9D26E22F71E1CD004655BF /* MemoryLeakDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MemoryLeakDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FB9D26CB2F71E1CB004655BF /* Test */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Test;
+			path = MemoryLeakDemo;
 			sourceTree = "<group>";
 		};
 		FB9D26DB2F71E1CD004655BF /* TestTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TestTests;
+			path = MemoryLeakDemoTests;
 			sourceTree = "<group>";
 		};
 		FB9D26E52F71E1CD004655BF /* TestUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TestUITests;
+			path = MemoryLeakDemoUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -85,9 +85,9 @@
 		FB9D26CA2F71E1CB004655BF /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				FB9D26C92F71E1CB004655BF /* Test.app */,
-				FB9D26D82F71E1CD004655BF /* TestTests.xctest */,
-				FB9D26E22F71E1CD004655BF /* TestUITests.xctest */,
+				FB9D26C92F71E1CB004655BF /* MemoryLeakDemo.app */,
+				FB9D26D82F71E1CD004655BF /* MemoryLeakDemoTests.xctest */,
+				FB9D26E22F71E1CD004655BF /* MemoryLeakDemoUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -110,11 +110,11 @@
 			fileSystemSynchronizedGroups = (
 				FB9D26CB2F71E1CB004655BF /* Test */,
 			);
-			name = Test;
+			name = MemoryLeakDemo;
 			packageProductDependencies = (
 			);
-			productName = Test;
-			productReference = FB9D26C92F71E1CB004655BF /* Test.app */;
+			productName = MemoryLeakDemo;
+			productReference = FB9D26C92F71E1CB004655BF /* MemoryLeakDemo.app */;
 			productType = "com.apple.product-type.application";
 		};
 		FB9D26D72F71E1CD004655BF /* TestTests */ = {
@@ -136,8 +136,8 @@
 			name = TestTests;
 			packageProductDependencies = (
 			);
-			productName = TestTests;
-			productReference = FB9D26D82F71E1CD004655BF /* TestTests.xctest */;
+			productName = MemoryLeakDemoTests;
+			productReference = FB9D26D82F71E1CD004655BF /* MemoryLeakDemoTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 		FB9D26E12F71E1CD004655BF /* TestUITests */ = {
@@ -159,8 +159,8 @@
 			name = TestUITests;
 			packageProductDependencies = (
 			);
-			productName = TestUITests;
-			productReference = FB9D26E22F71E1CD004655BF /* TestUITests.xctest */;
+			productName = MemoryLeakDemoUITests;
+			productReference = FB9D26E22F71E1CD004655BF /* MemoryLeakDemoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -407,7 +407,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.test.Test;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.memoryleakdemo.MemoryLeakDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -438,7 +438,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.test.Test;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.memoryleakdemo.MemoryLeakDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -459,7 +459,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.test.TestTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.memoryleakdemo.MemoryLeakDemoTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -467,7 +467,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MemoryLeakDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test";
 			};
 			name = Debug;
 		};
@@ -480,7 +480,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.test.TestTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.memoryleakdemo.MemoryLeakDemoTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -488,7 +488,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MemoryLeakDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test";
 			};
 			name = Release;
 		};
@@ -499,7 +499,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.test.TestUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.memoryleakdemo.MemoryLeakDemoUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -518,7 +518,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.test.TestUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.memoryleakdemo.MemoryLeakDemoUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;

@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  Test
+//  MemoryLeakDemo
 //
 //  Created by Vasuki Uday Kiran Vudathala on 3/23/26.
 //
@@ -15,14 +15,25 @@ struct ContentView: View {
     var body: some View {
         NavigationSplitView {
             List {
-                ForEach(items) { item in
+                Section("Memory Leak Demo") {
                     NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
+                        MemLeakDemoView()
                     } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
+                        Label("Show Memory Leak", systemImage: "exclamationmark.triangle.fill")
+                            .foregroundColor(.red)
                     }
                 }
-                .onDelete(perform: deleteItems)
+                
+                Section("Items") {
+                    ForEach(items) { item in
+                        NavigationLink {
+                            Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
+                        } label: {
+                            Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
+                        }
+                    }
+                    .onDelete(perform: deleteItems)
+                }
             }
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
