@@ -4,7 +4,7 @@ A SwiftUI iOS application demonstrating memory leak patterns and their detection
 
 ## Overview
 
-This project showcases a common memory leak scenario in Swift caused by strong reference cycles (retain cycles). It provides a visual demonstration of how objects can remain in memory even after they should be deallocated.
+This project showcases a common memory leak scenario in Swift caused by strong reference cycles (retain cycles). It provides a visual demonstration of how objects can remain in memory even after they should be deallocated
 
 ## Features
 
